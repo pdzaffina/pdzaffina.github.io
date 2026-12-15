@@ -19,7 +19,7 @@ For decades, we have described digital transformation in terms of people, proces
 
 People × Process × Technology = Outcomes
 
-People × Process x ~~Technology~~ = Outcomes
+People × Process ~~x Technology~~ = Outcomes
 
 *Technology implementation friction → 0*
 
